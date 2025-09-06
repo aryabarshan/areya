@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>فروشگاه لوازم یدکی خودرو</title>
+  <style>
+    /* Reset */
+    * {
+      box-sizing: border-box;
+      margin: 0; padding: 0;
+      font-family: 'Vazir', sans-serif;
+    }
+
+    body {
+      background: #f7f7f7;
+      direction: rtl;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #1e3d59;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 24px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .search-bar {
+      flex-grow: 1;
+      margin: 0 20px;
+    }
+
+    .search-bar input[type="text"] {
+      width: 100%;
+      padding: 8px 12px;
+      border-radius: 5px;
+      border: none;
+      font-size: 16px;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+      height: 300px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-size: 32px;
+      font-weight: bold;
+      text-shadow: 2px 2px 8px #000000aa;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .categories {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 40px;
+    }
+
+    .category-card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 23%;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      cursor: pointer;
+      transition: transform 0.3s;
+      text-align: center;
+    }
+
+    .category-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    .category-card img {
+      max-width: 100px;
+      margin-bottom: 15px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap: 25px;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .product-card img {
+      max-width: 100%;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      height: 180px;
+      object-fit: contain;
+    }
+
+    .product-card h3 {
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+
+    .product-card p.price {
+      font-weight: bold;
+      color: #1e3d59;
+      margin-bottom: 15px;
+      font-size: 16px;
+    }
+
+    .product-card button {
+      background: #1e3d59;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 7px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .product-card button:hover {
+      background: #16324f;
+    }
+
+    footer {
+      background: #1e3d59;
+      color: white;
+      padding: 15px 20px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    /* Responsive */
+    @media(max-width: 768px) {
+      .categories {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .category-card {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>لوازم یدکی خودرو</h1>
+    <nav>
+      <a href="#">خانه</a>
+      <a href="#">دسته‌بندی‌ها</a>
+      <a href="#">درباره ما</a>
+      <a href="#">تماس با ما</a>
+      <a href="#">ورود</a>
+    </nav>
+    <div class="search-bar">
+      <input type="text" placeholder="جستجو در قطعات..." />
+    </div>
+  </header>
+
+  <section class="hero">
+    بهترین قطعات یدکی خودرو را اینجا پیدا کنید
+  </section>
+
+  <div class="container">
+    <section class="categories">
+      <div class="category-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/1674/1674216.png" alt="دسته‌بندی موتور" />
+        <h3>موتور</h3>
+      </div>
+      <div class="category-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2966/2966545.png" alt="دسته‌بندی بدنه" />
+        <h3>بدنه</h3>
+      </div>
+      <div class="category-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/644/644878.png" alt="دسته‌بندی برق و الکترونیک" />
+        <h3>برق و الکترونیک</h3>
+      </div>
+      <div class="category-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2921/2921822.png" alt="دسته‌بندی لاستیک و چرخ" />
+        <h3>لاستیک و چرخ</h3>
+      </div>
+    </section>
+
+    <section class="products">
+      <div class="product-card">
+        <img src="https://cdn.pixabay.com/photo/2016/11/29/03/53/car-1869327_960_720.jpg" alt="فیلتر روغن" />
+        <h3>فیلتر روغن اصلی</h3>
+        <p class="price">120,000 تومان</p>
+        <button>افزودن به سبد خرید</button>
+      </div>
+      <div class="product-card">
+        <img src="https://cdn.pixabay.com/photo/2016/02/10/12/28/car-1190031_960_720.jpg" alt="شمع خودرو" />
+        <h3>شمع خودرو</h3>
+        <p class="price">80,000 تومان</p>
+        <button>افزودن به سبد خرید</button>
+      </div>
+      <div class="product-card">
+        <img src="https://cdn.pixabay.com/photo/2017/01/10/20/57/battery-1960539_960_720.jpg" alt="باتری ماشین" />
+        <h3>باتری ماشین 65 آمپر</h3>
+        <p class="price">1,200,000 تومان</p>
+        <button>افزودن به سبد خرید</button>
+      </div>
+      <div class="product-card">
+        <img src="https://cdn.pixabay.com/photo/2016/04/13/22/17/car-1321280_960_720.jpg" alt="لنت ترمز" />
+        <h3>لنت ترمز جلو</h3>
+        <p class="price">450,000 تومان</p>
+        <button>افزودن به سبد خرید</button>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    © 2025 فروشگاه لوازم یدکی خودرو - همه حقوق محفوظ است
+  </footer>
+</body>
+</html>
